@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Ghita EL MIR, future computer engineer, data and AI"/>
+  <img src="assets/header.svg" width="100%" alt="Ghita EL MIR, aspiring data and AI engineer"/>
 </p>
 
 <p align="center">
@@ -13,7 +13,7 @@
 <h2 align="center">☾ about me</h2>
 
 <p align="center">
-  <img src="assets/about.svg" width="85%" alt="whoami: Ghita EL MIR, future computer engineer at Mundiapolis University, Morocco. Interests: data science, AI and machine learning, LLMs and AI agents."/>
+  <img src="assets/about.svg" width="85%" alt="whoami: Ghita EL MIR, CS engineering student at Mundiapolis University, Morocco. Interests: data science, AI and machine learning, LLMs and AI agents."/>
 </p>
 
 <img src="assets/divider.svg" width="100%"/>

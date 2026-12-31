@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Ghita EL MIR, future computer engineer, data and AI">
-<title>Ghita EL MIR, future computer engineer, data and AI</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Ghita EL MIR, aspiring data and AI engineer">
+<title>Ghita EL MIR, aspiring data and AI engineer</title>
 <style>
 .tw{animation:tw ease-in-out infinite}
 @keyframes tw{0%,100%{opacity:.12}50%{opacity:.95}}
@@ -38,7 +38,7 @@
   <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#07040d" stop-opacity="0"/><stop offset="1" stop-color="#07040d" stop-opacity=".85"/></linearGradient>
   <linearGradient id="trail" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f6ecff"/><stop offset="1" stop-color="#f6ecff" stop-opacity="0"/></linearGradient>
   <clipPath id="screenClip"><rect x="772" y="167" width="236" height="146" rx="4"/></clipPath>
-  <clipPath id="typeClip"><rect x="82" y="230" width="0" height="30"><animate attributeName="width" values="0;12;24;36;48;60;72;84;96;108;120;132;144;156;168;180;192;204;216;228;240;252;264;276;288;300;312;324;336;348;360;372;384;396;408;420;432;324.0;216.0;108.0;0;0" keyTimes="0.0000;0.0511;0.0622;0.0733;0.0844;0.0956;0.1067;0.1178;0.1289;0.1400;0.1511;0.1622;0.1733;0.1844;0.1956;0.2067;0.2178;0.2289;0.2400;0.2511;0.2622;0.2733;0.2844;0.2956;0.3067;0.3178;0.3289;0.3400;0.3511;0.3622;0.3733;0.3844;0.3956;0.4067;0.4178;0.4289;0.4400;0.8600;0.8800;0.9000;0.9200;0.9400" calcMode="discrete" dur="9s" repeatCount="indefinite"/></rect></clipPath>
+  <clipPath id="typeClip"><rect x="82" y="230" width="0" height="30"><animate attributeName="width" values="0;12;24;36;48;60;72;84;96;108;120;132;144;156;168;180;192;204;216;228;240;252;264;276;288;300;312;324;243.0;162.0;81.0;0;0" keyTimes="0.0000;0.0548;0.0696;0.0844;0.0993;0.1141;0.1289;0.1437;0.1585;0.1733;0.1881;0.2030;0.2178;0.2326;0.2474;0.2622;0.2770;0.2919;0.3067;0.3215;0.3363;0.3511;0.3659;0.3807;0.3956;0.4104;0.4252;0.4400;0.8600;0.8800;0.9000;0.9200;0.9400" calcMode="discrete" dur="9s" repeatCount="indefinite"/></rect></clipPath>
   <mask id="crescent"><rect width="1200" height="420" fill="#fff"/><circle cx="1126" cy="64" r="31" fill="#000"/></mask>
   <filter id="glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
   <filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
@@ -242,13 +242,13 @@
 
   <!-- text -->
   <g class="fade">
-    <text x="82" y="132" font-family="'Fira Code', 'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="13" letter-spacing="4" fill="#8b7aa8">✦ ENGINEERING STUDENT · MUNDIAPOLIS</text>
+    <text x="82" y="132" font-family="'Fira Code', 'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="13" letter-spacing="4" fill="#8b7aa8">✦ CS ENGINEERING STUDENT · MUNDIAPOLIS</text>
   </g>
   <g class="flicker" filter="url(#glow)">
     <text x="78" y="205" font-family="Didot, 'Bodoni 72', 'Playfair Display', Georgia, 'Times New Roman', serif" font-size="68" font-style="italic" fill="url(#nameGrad)">Ghita EL MIR</text>
   </g>
-  <text x="82" y="252" font-family="'Fira Code', 'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="20" fill="#e0c3fc" textLength="432" lengthAdjust="spacingAndGlyphs" clip-path="url(#typeClip)">future computer engineer · data &amp; AI</text>
-  <rect x="85" y="235" width="10" height="21" fill="#ff8fab" class="blink"><animate attributeName="x" values="85;97;109;121;133;145;157;169;181;193;205;217;229;241;253;265;277;289;301;313;325;337;349;361;373;385;397;409;421;433;445;457;469;481;493;505;517;409.0;301.0;193.0;85;85" keyTimes="0.0000;0.0511;0.0622;0.0733;0.0844;0.0956;0.1067;0.1178;0.1289;0.1400;0.1511;0.1622;0.1733;0.1844;0.1956;0.2067;0.2178;0.2289;0.2400;0.2511;0.2622;0.2733;0.2844;0.2956;0.3067;0.3178;0.3289;0.3400;0.3511;0.3622;0.3733;0.3844;0.3956;0.4067;0.4178;0.4289;0.4400;0.8600;0.8800;0.9000;0.9200;0.9400" calcMode="discrete" dur="9s" repeatCount="indefinite"/></rect>
+  <text x="82" y="252" font-family="'Fira Code', 'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="20" fill="#e0c3fc" textLength="324" lengthAdjust="spacingAndGlyphs" clip-path="url(#typeClip)">aspiring data &amp; AI engineer</text>
+  <rect x="85" y="235" width="10" height="21" fill="#ff8fab" class="blink"><animate attributeName="x" values="85;97;109;121;133;145;157;169;181;193;205;217;229;241;253;265;277;289;301;313;325;337;349;361;373;385;397;409;328.0;247.0;166.0;85;85" keyTimes="0.0000;0.0548;0.0696;0.0844;0.0993;0.1141;0.1289;0.1437;0.1585;0.1733;0.1881;0.2030;0.2178;0.2326;0.2474;0.2622;0.2770;0.2919;0.3067;0.3215;0.3363;0.3511;0.3659;0.3807;0.3956;0.4104;0.4252;0.4400;0.8600;0.8800;0.9000;0.9200;0.9400" calcMode="discrete" dur="9s" repeatCount="indefinite"/></rect>
   <text x="82" y="292" font-family="Didot, 'Bodoni 72', 'Playfair Display', Georgia, 'Times New Roman', serif" font-size="17" font-style="italic" fill="#8b7aa8">// coding by moonlight</text>
   <text x="82" y="338" font-family="'Fira Code', 'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="13" letter-spacing="2" fill="#e0c097" opacity=".85">data science  ✦  AI  ✦  machine learning  ✦  LLM agents</text>
 </g>
