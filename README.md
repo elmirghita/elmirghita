@@ -3,6 +3,7 @@
 </p>
 
 <p align="center">
+  <a href="https://elmirghita.github.io"><img src="https://img.shields.io/badge/Portfolio-1a0b2e?style=for-the-badge&logo=githubpages&logoColor=e0c097"/></a>
   <a href="https://www.linkedin.com/in/ghita-el-mir-7aa7b9332/"><img src="https://img.shields.io/badge/LinkedIn-1a0b2e?style=for-the-badge&logo=linkedin&logoColor=c77dff"/></a>
   <a href="mailto:ghita.elmir.cs@gmail.com"><img src="https://img.shields.io/badge/Email-1a0b2e?style=for-the-badge&logo=gmail&logoColor=ff8fab"/></a>
 </p>
