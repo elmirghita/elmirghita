@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 34" width="1200" height="34" aria-hidden="true">
+<style>
+.spin{transform-box:fill-box;transform-origin:center;animation:spin 6s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+</style>
+<defs>
+  <linearGradient id="dl" gradientUnits="userSpaceOnUse" x1="60" y1="0" x2="1140" y2="0">
+    <stop offset="0" stop-color="#c77dff" stop-opacity="0"/><stop offset=".3" stop-color="#c77dff" stop-opacity=".7"/>
+    <stop offset=".7" stop-color="#ff8fab" stop-opacity=".7"/><stop offset="1" stop-color="#ff8fab" stop-opacity="0"/>
+  </linearGradient>
+  <filter id="g" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<line x1="60" y1="17" x2="1140" y2="17" stroke="url(#dl)" stroke-width="1.2"/>
+<circle cy="17" r="3" fill="#f6ecff" filter="url(#g)">
+  <animate attributeName="cx" values="80;1120" dur="6s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.1;.9;1" dur="6s" repeatCount="indefinite"/>
+</circle>
+<g filter="url(#g)"><path class="spin" d="M600 8 L604 17 L600 26 L596 17 Z" fill="#e0c097"/></g>
+</svg>
