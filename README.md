@@ -5,7 +5,6 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/ghita-el-mir-7aa7b9332/"><img src="https://img.shields.io/badge/LinkedIn-1a0b2e?style=for-the-badge&logo=linkedin&logoColor=c77dff"/></a>
   <a href="mailto:ghita.elmir.cs@gmail.com"><img src="https://img.shields.io/badge/Email-1a0b2e?style=for-the-badge&logo=gmail&logoColor=ff8fab"/></a>
-  <img src="https://komarev.com/ghpvc/?username=elmirghita&style=for-the-badge&color=7b2cbf&label=VISITORS"/>
 </p>
 
 <img src="assets/divider.svg" width="100%"/>
