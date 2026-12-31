@@ -53,7 +53,7 @@
 | More projects | Description | Stack |
 |---|---|---|
 | [**BiblioG**](https://github.com/elmirghita/BiblioG) | Library management system with dashboards | Symfony · PHP · Doctrine · Chart.js |
-| [**Spacenews**](https://github.com/elmirghita/Spacenews) | Space news mobile app | Dart · Flutter |
+| [**Spacenews**](https://github.com/elmirghita/Spacenews) | Mobile app with live space news (Spaceflight News API, search) and a mission planner for travel time and oxygen | Flutter · Dart · REST API |
 | [**GestionHopital**](https://github.com/elmirghita/GestionHopital) | Hospital management | Python |
 | [**Projet_Reseau_VLANs_Routage**](https://github.com/elmirghita/Projet_Reseau_VLANs_Routage) | VLANs and routing network project | Networking |
 
